@@ -347,28 +347,6 @@ The project demonstrates the practical application of the piezoelectric effect, 
 - Never short-circuit, overcharge, or deeply discharge lithium-ion batteries.
 - Do not connect an unprotected battery directly to a charging circuit that is not designed for its configuration.
 
-## 📂 Suggested Repository Structure
-
-```text
-Footstep-Power-Generation/
-│
-├── README.md
-│
-├── Arduino_Code/
-│   └── Footstep_Power_Generation.ino
-│
-├── Circuit_Diagram/
-│   └── circuit_diagram.png
-│
-├── Hardware_Images/
-│   ├── prototype_setup.jpg
-│   ├── piezoelectric_discs.jpg
-│   └── lcd_output.jpg
-│
-└── Project_Report/
-    └── Footstep_Power_Generation_Report.pdf
-```
-
 ## 🔑 Keywords
 
 `Footstep Power Generation` · `Piezoelectric Effect` · `Energy Harvesting` · `Arduino Nano` · `Embedded C` · `Voltage Measurement` · `Step Counter` · `I2C LCD` · `Renewable Energy` · `IoT Applications`
@@ -377,4 +355,4 @@ Footstep-Power-Generation/
 
 **Project Domain:** Embedded Systems | Renewable Energy | Energy Harvesting
 
-**Core Technologies:** Arduino Nano, Embedded C/C++, Piezoelectric Sensors, ADC, I2C Communication
+**Core Technologies:** Arduino Nano, Embedded C, Piezoelectric Sensors, ADC, I2C Communication
